@@ -8,8 +8,8 @@ My solution to the [Recipe Page](https://www.frontendmentor.io/challenges/recipe
 
 ## Links
 
-- [Frontend Mentor Solution](#)
-- [Live Preview](#)
+- [Frontend Mentor Solution](https://github.com/Cepilane/recipe-page.git)
+- [Live Preview](https://recipe-page-rosy-iota.vercel.app/)
 
 ---
 
